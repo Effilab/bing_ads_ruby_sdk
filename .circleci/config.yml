@@ -35,7 +35,7 @@ commands:
 jobs:
   build_4_x:
     docker:
-      - image: ruby:4.0.6
+      - image: ruby:4.0.10
     working_directory: ~/repo
     steps:
       - build
